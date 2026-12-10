@@ -1,10 +1,10 @@
-# Section 02: API Security Concepts.
+# Section 02: API Security Concepts. ✅
 
 API Security Concepts. 
 
 # What I Learned.
 
-# Roles in OAuth.
+# Roles in OAuth. ✅
 
 - 4 Roles in **OAuth** server:
 
@@ -13,13 +13,13 @@ API Security Concepts.
 </div>
 
 
-# Application Types.
+# Application Types. ✅
 
-# User Consent.
+# User Consent. ✅
 
-# Front Channel vs Back Channel.
+# Front Channel vs Back Channel. ✅
 
-# Quiz 02: Front Channel vs Back Channel.
+# Quiz 02: Front Channel vs Back Channel. ✅
 
 
 <details>
@@ -58,9 +58,9 @@ Question 02:
 </details>
 
 
-# Application Identity.
+# Application Identity. ✅
 
-# Quiz 03: API Security Concepts.
+# Quiz 03: API Security Concepts. ✅
 
 
 <details>

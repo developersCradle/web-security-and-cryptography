@@ -1,10 +1,10 @@
-# Section 01: Introduction.
+# Section 01: Introduction. ✅
 
 Introduction.
 
 # What I Learned.
 
-# Intro to this Course.
+# Intro to this Course. ✅
 
 <div align="center">
     <img src="Introduction.PNG" alt="The Nuts and Bolts of OAuth 2.0." width="600"/>
@@ -37,7 +37,7 @@ Introduction.
     - Mobile/Native.
     - SPA's.
 
-# A Brief History of OAuth.
+# A Brief History of OAuth. ✅
 
 - Before **OAuth** there was **basic authentication**!
 
@@ -60,7 +60,7 @@ Introduction.
     <img src="Oauth_In_Smart_Tvs.PNG" alt="The Nuts and Bolts of OAuth 2.0." width="600"/>
 </div>
 
-# How OAuth Improves Application Security.
+# How OAuth Improves Application Security. ✅
 
 <div align="center">
     <img src="Basic_Authentiac.PNG" alt="The Nuts and Bolts of OAuth 2.0." width="600"/>
@@ -91,7 +91,7 @@ Introduction.
     - This token is then passed for the application to use!
 
 
-# OAuth vs OpenID Connect.
+# OAuth vs OpenID Connect. ✅
 
 - **OAuth**:
     - Was designed to access to API.
@@ -125,7 +125,7 @@ Introduction.
     <img src="Seperation_Of_Responsibilities.PNG" alt="The Nuts and Bolts of OAuth 2.0." width="600"/>
 </div>
 
-# Quiz 01: The Basics.
+# Quiz 01: The Basics. ✅
 
 <details>
 <summary id="Question_01" open="true"> <b>Question 01.</b> </summary>

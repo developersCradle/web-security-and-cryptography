@@ -1,10 +1,10 @@
-# Section 09 - Introduction to OpenID Connect.
+# Section 09 - Introduction to OpenID Connect. ✅
 
 Introduction to OpenID Connect.
 
 # What I Learned.
 
-# What is an ID Token.
+# What is an ID Token. ✅
 
 - **ID tokens** are **JWT tokens**.
 
@@ -51,7 +51,7 @@ Introduction to OpenID Connect.
 signature
 ````
 
-# How ID Tokens are Different from Access Tokens.
+# How ID Tokens are Different from Access Tokens. ✅
 
 <div align="center">
     <img src="Token_Are_The_Same.PNG" alt="The Nuts and Bolts of OAuth 2.0." width="600"/>
@@ -90,7 +90,7 @@ signature
 
 - Not all the **OAuth** server would use the **access tokens** format as **JWT**!
 
-# Obtaining an ID Token.
+# Obtaining an ID Token. ✅
 
 - How to obtain `id_token`?
     - Most popular is to use **Authorization Code Flow** (Recommended)!
@@ -117,11 +117,8 @@ https://authorization-server.com/auth?
   code_challenge_method=S256
 ````
 
+# Hybrid OpenID Connect Flows. ✅
 
+# Validating and Using an ID Token. ✅
 
-
-# Hybrid OpenID Connect Flows.
-
-# Validating and Using an ID Token.
-
-# Assignment 06: Getting the User's Name and Email Address using OpenID Connect.
+# Assignment 06: Getting the User's Name and Email Address using OpenID Connect. ✅

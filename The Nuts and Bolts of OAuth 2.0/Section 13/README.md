@@ -1,12 +1,18 @@
-# Section 13: Choosing Token Lifetimes.
+# Section 13: Choosing Token Lifetimes. ✅
 
 Choosing Token Lifetimes. 
 
 # What I Learned.
 
-# Introduction.
+# Reasons Why an Access Token May become Invalidated. ✅
 
-# Quiz 05: Token Lifetime Quiz.
+# The Problem with Local Validation. ✅
+
+# Token Lifetime Considerations. ✅
+
+# How Applications can Revoke Access Tokens. ✅
+
+# Quiz 05: Token Lifetime Quiz. ✅
 
 
 <details>

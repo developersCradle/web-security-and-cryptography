@@ -4,4 +4,6 @@ OAuth for the Internet of Things.
 
 # What I Learned.
 
-# Introduction.
+# Limitations of IoT and Smarthome Devices.✅
+ 
+# Device Flow for Browserless Devices. ✅

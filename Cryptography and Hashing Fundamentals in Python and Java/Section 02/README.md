@@ -84,7 +84,7 @@ Cryptography Fundamentals.
     - `Private Key Cryptosystem` or `Symmetric Cryptosystem`
 
 > [!IMPORTANT]  
-> Notice the, they have the **same key** for **encryption** and **decryption**!
+> ⁉️ Notice the, they have the **same key** for **encryption** and **decryption**! ⁉️
 
 2. Symmetric keys come with one weakness!
     - The **Private Key must be exchanged**!

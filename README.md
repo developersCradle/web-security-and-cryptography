@@ -56,19 +56,27 @@ chnage this to the
 https://chatgpt.com/c/6aae8529-5714-83eb-a695-70b59c040440
  -->
 
-<p align="center">
-    <img 
-    id="studying" 
-    src="Web_Security_And_Cryptography_Caption.png" 
-    style="height: 100px; width: 900px;">
+<p 
+align="center"
+/>
+    <img
+    src="Web_Security_And_Cryptography_Caption.png"  
+    alt="Web security and cryptography caption!"
+    id="Web_Security_And_Cryptography_Caption?trk=public_profile_see-credential" 
+    style="height: 100px; width: 900px;"
+    />
     <br> <text> <b>SSL/TLS</b>, <b>cryptography</b>, and <b>developer security practices</b>!</text>
 </p>
 
-<p align="center">
+<p 
+align="center"
+/>
    <img 
-   src="Security_Coruses_Graphics.png" 
-   alt="Security coruses graphics!"
-   width="600" height="400"/>
+   src="Security_Courses_Graphics.png" 
+   alt="Security courses_graphics!"
+   id="Security_Courses_Graphics?trk=public_profile_see-credential"
+   width="600" height="400"
+   />
 </p>
 
 - For these courses one should configure **GIT** for handle projects.
@@ -86,23 +94,27 @@ TODO this
 
 # Cybersecurity for Developers: From Basics to Best Practices.
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    id="Cybersecurity_For_Developers_From_Basics_To_Best_Practices_Description?trk=public_profile_see-credential" src="Cybersecurity_For_Developers_From_Basics_To_Best_Practices_Description_Test.PNG" alt="Cybersecurity for developers from basics to best practices_Description!"
-    style="width: 680px;">
+    src="Cybersecurity_For_Developers_From_Basics_To_Best_Practices_Description_Test.PNG" 
+    alt="Cybersecurity for developers from basics to best practices description!"
+    id="Cybersecurity_For_Developers_From_Basics_To_Best_Practices_Description?trk=public_profile_see-credential"
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *Cybersecurity for Developers: From Basics to Best Practices* by **Andrii Piatakha** ©. 
 
-> Some story of victory here! 🐟<br><br>
-> ~ *DevelopersCradle*
+> Some story of victory here! 🐟<br><br> ~ *DevelopersCradle*
 
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-[The course at Udemy](https://www.udemy.com/course/cybersecurity-learnit/). 
+[Course at Udemy](https://www.udemy.com/course/cybersecurity-learnit/). 
 
 [Content maker](https://it-bulls.com/).
 
@@ -114,9 +126,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img 
+    src="#" 
+    alt="course intros" 
+    style="width:490px;height:510px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -128,26 +152,37 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 - [ ] stuff.
 
-<p align="center">
-    <img id="Advanced Java Topics: Java Reflection - Master Class" src="OWASP_API_Security_Top_10_With_Java_Examples_Caption.png" style="height: 120px; width: 1200px;">
+<p 
+align="center"
+/>
+    <img 
+    src="OWASP_API_Security_Top_10_With_Java_Examples_Caption.png" 
+    alt="OWASP API security top 10 with java examples caption!"
+    id="OWASP_API_Security_Top_10_With_Java_Examples_Caption?trk=public_profile_see-credential"
+    style="height: 120px; width: 1200px;"
+    />
 </p>
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    id="OWASP_API_Security_Top_10_With_Java_Examples_Description?trk=public_profile_see-credential" src="OWASP_API_Security_Top_10_With_Java_Examples_Description.PNG" alt="OWASP API security top 10 with java examples description!"
-    style="width: 680px;">
+    src="OWASP_API_Security_Top_10_With_Java_Examples_Description.PNG"
+    alt="OWASP API security top 10 with java examples description!"
+    id="OWASP_API_Security_Top_10_With_Java_Examples_Description?trk=public_profile_see-credential" 
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *OWASP API Security Top 10 2021/2023/2025 with Java Examples* by **Andrii Piatakha** ©. 
 
-> Some story of victory here! 🐟<br><br>
-> ~ *DevelopersCradle*
+> Some story of victory here! 🐟<br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
- [The course at Udemy](https://www.udemy.com/course/owasp-learnit/). 
+[Course at Udemy](https://www.udemy.com/course/owasp-learnit/). 
 
 [Content maker](https://it-bulls.com/).
 
@@ -159,9 +194,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img 
+    src="#" 
+    alt="course intros" 
+    style="width:490px;height:510px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -191,30 +238,32 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 - [ ] stuff.
 
-<!-- <p align="center">
+<p align="center">
     <img 
-    src="The_Nuts_And_Bolts_Of_OAuth_2.0_Caption.png" 
-    alt="The nuts and bolts of oAuth 2.0 caption!" style="width:1600px;height:90px;" />
-</p>  -->
-
-# Cryptography and Hashing Fundamentals in Python and Java.
+    src="Cryptography_And_Hashing_Fundamentals_In_Python_And_Java_Caption.png" 
+    alt="Cryptography and hashing fundamentals in python and java caption!" 
+    style="width:1600px;height:90px;" 
+    />
+</p>
 
 <p align="center">
     <img 
-    id="Cryptography_And_Hashing_Fundamentals_In_Python_And_Java_Description?trk=public_profile_see-credential" src="Cryptography_And_Hashing_Fundamentals_In_Python_And_Java_Description.PNG" alt="Cryptography and hashing fundamentals in python and java description!"
-    style="width: 680px;">
+    src="Cryptography_And_Hashing_Fundamentals_In_Python_And_Java_Description.PNG"
+    alt="Cryptography and hashing fundamentals in python and java description!"
+    id="Cryptography_And_Hashing_Fundamentals_In_Python_And_Java_Description?trk=public_profile_see-credential" 
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *Cryptography and Hashing Fundamentals in Python and Java* **Holczer Balazs** ©.
 
-> Some story of victory here! 🐟<br><br>
-> ~ *DevelopersCradle*
+> Some story of victory here! 🐟<br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-[The course at Udemy](https://www.udemy.com/course/learn-cryptography-basics-in-python/).
+[Course at Udemy](https://www.udemy.com/course/learn-cryptography-basics-in-python/).
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:
 
@@ -223,9 +272,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img 
+    src="#" 
+    alt="course intros" 
+    style="width:490px;height:510px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -265,27 +326,38 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 - [ ] Do the basic Caesar cipher.
 - [ ] Same with C++.
 
-<p align="center">
-    <img id="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Caption?trk=public_profile_see-credential" src="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Caption.png" style="height: 120px; width: 1200px;">
+<p 
+align="center"
+/>
+    <img 
+    src="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Caption.png"
+    alt="The complete SSL and TLS guide HTTP to HTTPS caption!"
+    id="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Caption?trk=public_profile_see-credential" 
+    style="height: 120px; width: 1200px;"
+    />
 </p>
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    id="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Description?trk=public_profile_see-credential" src="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Description.PNG" alt="The complete SSL and TLS guide HTTP to HTTPS description!"
-    style="width: 680px;">
+    src="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Description.PNG"
+    alt="The complete SSL and TLS guide HTTP to HTTPS description!"
+    id="The_Complete_SSL_And_TLS_Guide_HTTP_To_HTTPS_Description?trk=public_profile_see-credential" 
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *The Complete SSL and TLS Guide: HTTP to HTTPS* by the **Holczer Balazs** ©.
 
-> Some story of victory here! 🐟<br><br>
-> ~ *DevelopersCradle*
+> Some story of victory here! 🐟<br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
 
-[The course at Udemy](https://www.udemy.com/course/ssl-complete-guide/).
+[Course at Udemy](https://www.udemy.com/course/ssl-complete-guide/).
 
 [Content maker](https://stashchuk.com/).
 
@@ -297,9 +369,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img 
+    src="#" 
+    alt="course intros" 
+    style="width:490px;height:510px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -325,30 +409,39 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 - [ ] Add here.
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
     src="The_Nuts_And_Bolts_Of_OAuth_2.0_Caption.png" 
-    alt="The nuts and bolts of oAuth 2.0 caption!" style="width:1600px;height:90px;" />
+    alt="The nuts and bolts of oAuth 2.0 caption!" 
+    id="The_Nuts_And_Bolts_Of_OAuth_2.0_Caption?trk=public_profile_see-credential" 
+    style="width:1600px;height:90px;" 
+    />
 </p> 
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    id="The_Nuts_And_Bolts_Of_OAuth_2.0_Description?trk=public_profile_see-credential" src="The_Nuts_And_Bolts_Of_OAuth_2.0_Description.PNG" alt="The nuts and bolts of OAuth 2.0 description!"
-    style="width: 680px;">
+    src="The_Nuts_And_Bolts_Of_OAuth_2.0_Description.PNG" 
+    alt="The nuts and bolts of OAuth 2.0 description!"
+    id="The_Nuts_And_Bolts_Of_OAuth_2.0_Description?trk=public_profile_see-credential" 
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *The Nuts and Bolts of OAuth 2.0* by the **Aaron Parecki** ©.
 
 > When I was working on integrating our systems with the services provided by Finnish **P**atent and **R**egistration Office (**PRH**), one of the challenges was establishing a secure and standards-based connection using **OpenID** Connect on top of **OAuth 2.0**. 🐟
 >
-> To connect successfully with the **PRH** service, I needed to understand how **OpenID** Connect extends **OAuth 2.0** by adding an identity layer. This meant not only obtaining access tokens for API calls but also understanding how identity information is issued, validated, and trusted between systems. 🐟 <br><br>
-> ~ *DevelopersCradle*
+> To connect successfully with the **PRH** service, I needed to understand how **OpenID** Connect extends **OAuth 2.0** by adding an identity layer. This meant not only obtaining access tokens for API calls but also understanding how identity information is issued, validated, and trusted between systems. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-[The course at Udemy](https://www.udemy.com/course/oauth-2-simplified/).
+[Course at Udemy](https://www.udemy.com/course/oauth-2-simplified/).
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:
 
@@ -357,9 +450,20 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<p id="Logo_Combination" align="center">
-    <img src="Glorious_Milestone_Front_Of_PRH.jpeg" alt="course intros" style="width:490px;height:510px;"/>
-    <img src="Dummy_Cert.png" alt="course intros" style="width:490px;height:310px;"/>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img
+     src="Glorious_Milestone_Front_Of_PRH.gif" 
+     alt="Glorious milestone front of PRH!" 
+     style="width:520px;height:510px;"
+     />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
 </p>
 
 
@@ -390,11 +494,11 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 #### The Quizzes and Labs.
 
-* **Section 04**:
+* **Section 04** - OAuth for Server-Side Applications.
     * *Assignment*:
         * [Assignment 02: OAuth for Web Server Applications](https://github.com/developersCradle/web-security-and-cryptography/tree/main/The%20Nuts%20and%20Bolts%20of%20OAuth%202.0/Section%2004#assignment-02-oauth-for-web-server-applications).
 
-* **Section 09**:
+* **Section 09** - Introduction to OpenID Connect.
     * *Assignment*:
         * [Assignment 06: Getting the User's Name and Email Address using OpenID Connect](https://github.com/developersCradle/web-security-and-cryptography/tree/main/The%20Nuts%20and%20Bolts%20of%20OAuth%202.0/Section%2009#assignment-06-getting-the-users-name-and-email-address-using-openid-connect).
 
@@ -404,22 +508,26 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
     <img id="Cryptography and Hashing Fundamentals in Python and Java caption" src="The Complete SSL and TLS Guide HTTP to HTTPS description.png"  style="height: 70px; width: 900px;">
 </p> -->
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    id="Spring_Security_Zero_To_Master_Along_With_JWT_OAUTH2_Description?trk=public_profile_see-credential" src="Spring_Security_Zero_To_Master_Along_With_JWT_OAUTH2_Description.PNG" alt="Spring security zero to master along with JWT OAUTH2 description!"
-    style="width: 680px;">
+    src="Spring_Security_Zero_To_Master_Along_With_JWT_OAUTH2_Description.PNG"
+    alt="Spring security zero to master along with JWT OAUTH2 description!"
+    id="Spring_Security_Zero_To_Master_Along_With_JWT_OAUTH2_Description?trk=public_profile_see-credential" 
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *Spring Security Zero to Master along with JWT,OAUTH2* by the **Madan Reddy** and **Eazy Bytes** ©.
 
-> 🐟 <br><br>
-> ~ *DevelopersCradle*
+> 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-[The course at Udemy](https://www.udemy.com/course/spring-security-zero-to-master).
+[Course at Udemy](https://www.udemy.com/course/spring-security-zero-to-master).
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:
 
@@ -427,9 +535,21 @@ If the content sparked :fire: your interest, please consider buying the course a
 Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
 ?trk=public_profile_see-credential  -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img 
+    src="#" 
+    alt="course intros" 
+    style="width:490px;height:510px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -454,22 +574,26 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 </p> -->
 
 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    id="OpenID_Connect_And_JWT_User_Identity_For_Your_Apps_And_APIs_Description?trk=public_profile_see-credential" src="OpenID_Connect_And_JWT_User_Identity_For_Your_Apps_And_APIs_Description.PNG" alt="OpenID connect and JWT user identity for your apps and APIs description!"
-    style="width: 680px;">
+    src="OpenID_Connect_And_JWT_User_Identity_For_Your_Apps_And_APIs_Description.PNG" 
+    alt="OpenID connect and JWT user identity for your apps and APIs description!"
+    id="OpenID_Connect_And_JWT_User_Identity_For_Your_Apps_And_APIs_Description?trk=public_profile_see-credential"
+    style="width: 680px;"
+    />
 </p>
 
 All course material from *OpenID Connect & JWT: User identity for your apps & APIs* by the **Matthias Biehl** ©.
 
-> 🐟 <br><br>
-> ~ *DevelopersCradle*
+> 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-[The course at Udemy](https://www.udemy.com/course/openid-connect/).
+[Course at Udemy](https://www.udemy.com/course/openid-connect/).
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book: 
 
@@ -478,9 +602,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center"
+/>
+    <img 
+    src="#" 
+    alt="course intros" 
+    style="width:490px;height:510px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="course intros" 
+    style="width:490px;height:310px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 

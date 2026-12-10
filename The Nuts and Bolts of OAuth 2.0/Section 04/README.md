@@ -1,15 +1,13 @@
-# Section 04: OAuth for Server-Side Applications.
+# Section 04: OAuth for Server-Side Applications. ✅
 
 OAuth for Server-Side Applications. 
 
 # What I Learned.
 
-# Introduction.
-
-# Registering an Application.
+# Registering an Application. ✅
 
 > [!NOTE]
-> Application registration = creating a trusted client in the Authorization Server and obtaining a **Client ID** (and sometimes a **Client Secret**).
+>  📝 Application registration = creating a trusted client in the Authorization Server and obtaining a **Client ID** (and sometimes a **Client Secret**). 📝
 
 - When we register the OAuth with given **Authorization Server**!
 
@@ -52,7 +50,7 @@ OAuth for Server-Side Applications.
                 - Desktop app executables
             - Can eventually be extracted by users.
 
-# Authorization Code Flow for Web Applications.
+# Authorization Code Flow for Web Applications. ✅
 
 <div align="center">
     <img src="Summary_Of_The_Flow_Authorization_For_Web_Applications.PNG" alt="The Nuts and Bolts of OAuth 2.0." width="600"/>
@@ -271,10 +269,6 @@ OAuth for Server-Side Applications.
 
 > [!TIP]
 > Keep in mind every **Oath server** behave a **little bit differently**!
-
-
-
-
 
 
 - todo some flow

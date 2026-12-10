@@ -1,13 +1,18 @@
-# Section 12: JWT Access Tokens.
+# Section 12: JWT Access Tokens. ✅
 
 JWT Access Tokens.
 
 # What I Learned.
 
-# Introduction.
+# The Structure of a JWT Access Token. ✅
 
+# Remote Token Introspection. ✅
 
-# Quiz 04: JWT Access Tokens.
+# Local Token Validation. ✅
+
+# The Best of Both Worlds: Using an API Gateway. ✅
+
+# Quiz 04: JWT Access Tokens. ✅
 
 <details>
 <summary id="Question_01" open="true"> <b>Question 01.</b> </summary>
