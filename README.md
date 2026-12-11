@@ -72,7 +72,7 @@ align="center"
 align="center"
 />
    <img 
-   src="Security_Courses_Graphics.png" 
+   src="Security_Courses_Graphics.gif" 
    alt="Security courses_graphics!"
    id="Security_Courses_Graphics?trk=public_profile_see-credential"
    width="600" height="400"
@@ -84,15 +84,17 @@ align="center"
     - `git config --global core.longpaths true`.
 
 
-<!-- 
-TODO this 
-<p align="center">
+<p 
+align="center"
+/>
     <img 
-    src="The_Nuts_And_Bolts_Of_OAuth_2.0_Caption.png" 
-    alt="The nuts and bolts of oAuth 2.0 caption!" style="width:1600px;height:90px;" />
-</p>  -->
+    src="Cybersecurity_For_Developers_From_Basics_To_Best_Practices_Caption.png" 
+    alt="Cybersecurity for developers from basics to best practices caption!" 
+    id="Cybersecurity_For_Developers_From_Basics_To_Best_Practices_Caption?trk=public_profile_see-credential"
+    style="width:1600px;height:90px;" 
+    />
+</p>
 
-# Cybersecurity for Developers: From Basics to Best Practices.
 
 <p 
 align="center"
@@ -490,7 +492,7 @@ align="center"
 
 #### Additional stuff.
 
-- [ ] Add here.
+- [ ] Do the chapters to folder!
 
 #### The Quizzes and Labs.
 
@@ -502,11 +504,17 @@ align="center"
     * *Assignment*:
         * [Assignment 06: Getting the User's Name and Email Address using OpenID Connect](https://github.com/developersCradle/web-security-and-cryptography/tree/main/The%20Nuts%20and%20Bolts%20of%20OAuth%202.0/Section%2009#assignment-06-getting-the-users-name-and-email-address-using-openid-connect).
 
-# Spring Security Zero to Master along with JWT,OAUTH2.
 
-<!-- <p align="center">
-    <img id="Cryptography and Hashing Fundamentals in Python and Java caption" src="The Complete SSL and TLS Guide HTTP to HTTPS description.png"  style="height: 70px; width: 900px;">
-</p> -->
+<p 
+align="center"
+/>
+    <img 
+    src="Spring_Security_Zero_To_Master_Along_With_JWT_And_OAUTH2_Caption.png"
+    alt="Spring security zero to master along with JWT and OAUTH2 caption!"
+    id="Spring_Security_Zero_To_Master_Along_With_JWT_And_OAUTH2_Caption?trk=public_profile_see-credential" 
+    style="height: 110px; width: 900px;"
+    />
+</p>
 
 <p 
 align="center"
@@ -567,11 +575,16 @@ align="center"
     * *Assignment*:
         * [](#).
 
-# OpenID Connect & JWT: User identity for your apps & APIs.
-
-<!-- <p align="center">
-    <img id="Cryptography and Hashing Fundamentals in Python and Java caption" src="The Complete SSL and TLS Guide HTTP to HTTPS description.png"  style="height: 70px; width: 900px;">
-</p> -->
+<p 
+align="center"
+/>
+    <img 
+    src="OpenID_Connect_And_JWT_User_Identity_For_Your_Apps_And_APIs_Caption.png"
+    alt="OpenID connect and JWT user identity for your apps and APIs caption!"
+    id="OpenID_Connect_And_JWT_User_Identity_For_Your_Apps_And_APIs_Caption?trk=public_profile_see-credential" 
+    style="height: 70px; width: 900px;"
+    />
+</p> 
 
 
 <p 
